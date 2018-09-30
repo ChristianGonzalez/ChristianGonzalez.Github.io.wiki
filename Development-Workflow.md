@@ -76,6 +76,10 @@ git commit
 ![](https://www.atlassian.com/dam/jcr:c711253f-b07c-4800-b85a-8629316d1500/08.svg)
 After adding a few commits, A team member decides their feature is ready. This would be an appropriate time to open a **pull request** asking to merge their feature into `dev`. Note that features should never be merged directly into `master`.
 
+### Pull Requests
+When a feature is complete, create a pull request on GitHub so other team members can review the changes. When submitting a PR, make sure to add a detailed description of what changed and what other team members should do to test the feature.
+> I say that, in general, when at least one of us approves a PR, we can merge it in. - Jonathan
+
 ### Preparing for release
 ![](https://www.atlassian.com/dam/jcr:f73e8e55-1141-4111-a2b7-ad4290dfc174/09.svg)
 While a team member is still working on their feature, another team member starts to prepare the first official release of the project. Like feature development, they use a new branch to encapsulate the release preparations. This step is also where the release’s version number is established:
