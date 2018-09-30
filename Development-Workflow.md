@@ -104,6 +104,8 @@ git branch -d release-0.1
 
 Release branches act as a buffer between feature development (`dev`) and public releases (`master`). Whenever you merge something into `master`, you should tag the commit for easy reference:
 
+> I've discovered that it's easier to tag releases directly on GitHub; so I suggest we do that instead - Jonathan
+
 ```
 git tag -a 0.1 -m "Initial public release" master
 git push --tags
